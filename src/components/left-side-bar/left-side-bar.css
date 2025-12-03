@@ -1,0 +1,100 @@
+.left-side-bar {
+    height: 100vh;
+    width: 15vw;
+    border-right: solid 2px #D5D5D5;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+}
+.left-side-bar nav{
+    flex: 0.4;
+    border-bottom: solid #A8A8A8 2px;
+}
+.left-side-bar nav h1{
+    font-weight: lighter;
+    display: flex;
+    font-size: clamp(0.8rem,2vw,1.3rem);
+    justify-content: center;
+    margin-bottom: 2.5rem;
+    white-space: nowrap;
+}
+.left-side-bar nav img{
+    aspect-ratio: 1/1;
+    height: clamp(0.8rem,2vw,1.3rem);
+}
+.left-side-bar ul li{
+    list-style: none;
+    color: #707070;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: clamp(0.7rem,1.3vw,1rem);
+}
+.left-side-bar ul li a {
+    text-decoration: none;
+    color: #707070;
+}
+.left-side-bar ul li img {
+    aspect-ratio: 1/1;
+    width: 1.4rem;
+}
+.left-side-bar ul{
+    padding: 0;
+}
+.help-section {
+    margin-top: auto;
+    border-top: solid #A8A8A8 2px;
+}
+.help-section ul li {
+    font-size: clamp(0.7rem,2vw,0.9rem);
+    white-space: nowrap;
+    cursor: pointer;
+}
+.help-section ul li img{
+    height: clamp(0.8rem,2vw,1.3rem);
+}
+.about-section {
+    margin-top: 1rem;
+}
+.about-section button{
+    width: 100%;
+    background-color: white;
+    border: 1px #707070 solid;
+    color: #707070;
+    padding: 0.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.about-section .itc-social-media{
+    display: flex;
+    margin-top: 0.5rem;
+    gap: 2%;
+}
+.about-section .itc-social-media a {
+    flex: 0.2;
+    border: #707070 solid 1px;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.about-section .itc-email{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #707070;
+}
+.about-section .itc-email p{
+    font-size: clamp(0.7rem,1vw,1rem);
+}
+.about-section .itc-social-media img{
+    height: clamp(0.8rem,2vw,1.3rem);
+}
+footer {
+    color: #707070;
+    font-size: 0.6rem;
+    text-align: center;
+}

@@ -1,0 +1,19 @@
+.search-bar {
+    width: 100%;
+    padding: 0.8rem;
+    border-radius: 5px;
+    border-style: none;
+    background-color: #F5F5F5; 
+}
+.search-bar-container {
+    position: relative;
+    margin-bottom: 2rem;
+}
+.search-icon {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    width: 18px;
+    height: 18px;
+    transform: translateY(-50%);
+}
